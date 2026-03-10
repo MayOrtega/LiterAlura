@@ -1,0 +1,10 @@
+com\alura\literalura\dto\GutendexResponse.class
+com\alura\literalura\model\Author.class
+com\alura\literalura\repository\AuthorRepository.class
+com\alura\literalura\service\BookService.class
+com\alura\literalura\service\GutendexClient.class
+com\alura\literalura\dto\AuthorDTO.class
+com\alura\literalura\model\Book.class
+com\alura\literalura\dto\BookDTO.class
+com\alura\literalura\repository\BookRepository.class
+com\alura\literalura\LiterAluraApplication.class
